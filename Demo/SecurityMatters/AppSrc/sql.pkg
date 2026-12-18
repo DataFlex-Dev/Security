@@ -38,6 +38,7 @@ Define FUNC_SQLBUFFERSTATUS        for 1000025
 Define FUNC_SQLSETPROCSCHEMA       for 1000026
 Define FUNC_SQLGETMESSAGE          for 1000027
 Define FUNC_SQLSETSTMTINTATTRIB    for 1000028
+Define FUNC_SQLTOKENLOGIN          for 1000029
 
 // Embedded SQL statement attribute constants
 Define SQLSTMTATTRIB_COLUMNCOUNT    for 1

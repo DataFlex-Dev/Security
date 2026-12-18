@@ -1,0 +1,16 @@
+{
+    "dependencies": [
+        "DataFlex-dev/Web UI Server#1.0.58",
+        "DataFlex-dev/Web UI Flat Desktop Theme#1.0.5",
+        "DataFlex-dev/Security - CNG#1.0.2",
+        "DataFlex-dev/Security - Libsodium#1.0.1"
+    ],
+    "df": 26.0,
+    "projects": [
+        "WebApp.src",
+        "PwnedPasswordsImport.src",
+        "SecurityBasics.src",
+        "DBLogin.src",
+        "PasscodeTiming.src"
+    ]
+}
