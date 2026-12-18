@@ -1,0 +1,23 @@
+{
+    "dependencies": {
+        "DataFlex-dev/Security - CNG": {
+            "ref": "1.0.2"
+        },
+        "DataFlex-dev/Security - Core": {
+            "ref": "1.0.0"
+        },
+        "DataFlex-dev/Security - Libsodium": {
+            "ref": "1.0.1"
+        },
+        "DataFlex-dev/Web UI": {
+            "ref": "1.0.58"
+        },
+        "DataFlex-dev/Web UI Flat Desktop Theme": {
+            "ref": "1.0.5"
+        },
+        "DataFlex-dev/Web UI Server": {
+            "ref": "1.0.58"
+        }
+    },
+    "lockVersion": "1.0.0"
+}

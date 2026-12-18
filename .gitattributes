@@ -1,0 +1,68 @@
+# .gitattributes for DataFlex workspaces
+# Patterns use [Xx] pairs because matching can be case-sensitive (CUSTOMER.FD vs customer.fd).
+# When several lines match a file, the later line wins.
+
+# Detect text files and store them with LF line endings, to avoid line-ending-only diffs.
+# Working-folder line endings still follow each user's Git settings.
+* text=auto
+
+# --- DataFlex source ---
+*.[Ss][Rr][Cc]       linguist-language=DataFlex
+*.[Pp][Kk][Gg]       linguist-language=DataFlex
+*.[Vv][Ww]           linguist-language=DataFlex
+*.[Dd][Gg]           linguist-language=DataFlex
+*.[Ss][Ll]           linguist-language=DataFlex
+*.[Bb][Pp]           linguist-language=DataFlex
+*.[Ww][Oo]           linguist-language=DataFlex
+*.[Rr][Vv]           linguist-language=DataFlex
+*.[Dd][Dd]           linguist-language=DataFlex
+*.[Ii][Nn][Cc]       linguist-language=DataFlex
+*.[Mm][Nn]           linguist-language=DataFlex
+*.[Tt][Pp][Ll]       linguist-language=DataFlex
+*.[Ff][Rr][Mm]       linguist-language=DataFlex
+# DataFlex compile/API headers are DataFlex source, not C/C++
+*.[Hh]               linguist-language=DataFlex
+
+# Table definitions: DataFlex code, but written by the tools
+*.[Ff][Dd]           linguist-language=DataFlex linguist-generated
+
+# --- Workspace and configuration files ---
+*.[Ss][Ww][Ss]       linguist-language=JSON
+*.[Ss][Ww][Ss].[Ll][Oo][Cc][Kk] linguist-generated
+*.[Ww][Ss]           linguist-language=INI
+
+# --- Embedded database files ---
+[Ff][Ii][Ll][Ee][Ll][Ii][Ss][Tt].[Cc][Ff][Gg] binary
+*.[Dd][Aa][Tt]       binary
+*.[Kk][0-9]          binary
+*.[Kk]1[0-9]         binary
+*.[Vv][Ll][Dd]       binary
+*.[Hh][Dd][Rr]       binary
+
+# --- Third-party and package-installed code: keep out of language statistics ---
+AppHtml/DfEngine/**  linguist-vendored
+AppHtml/DataFlexReports/** linguist-vendored
+AppHtml/CssThemes/** linguist-vendored
+DfPkg/**             linguist-vendored
+
+
+# --- Documentation ---
+Help/**              linguist-documentation
+*.[Rr][Tt][Ff]       linguist-documentation
+
+# --- Generated files (normally ignored; marked in case any are committed) ---
+*.[Pp][Rr][Nn]       linguist-generated
+*.[Pp][Rr][Pp]       linguist-generated
+*.[Ee][Rr][Rr]       linguist-generated
+*.[Dd][Bb][Gg]       linguist-generated
+*.[Dd][Ee][Pp]       linguist-generated
+*.[Dd][Ss][Kk]       linguist-generated
+*.[Mm][Tt][Dd]       linguist-generated
+*.[Ll][Oo][Cc]       linguist-generated
+*.[Pp][Bb][Gg]       linguist-generated
+*.[Pp][Dd][Pp]       linguist-generated
+*.[Pp][Kk][Dd]       linguist-generated
+*.[Ff][Ll][Dd]       linguist-generated
+*.[Cc][Cc][Hh]       linguist-generated
+*.[Ll][Oo][Gg]       linguist-generated
+*.[Ee][Xx][Ee].[Mm][Aa][Nn][Ii][Ff][Ee][Ss][Tt] linguist-generated
