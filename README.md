@@ -30,9 +30,15 @@ If applicable, list the external components used in the table below:
 | Component | Version       |
 | --------- | ------------- |
 | libsodium | 1.0.20-stable |
+| jQuery    | 4.1.0         |
+| QRCode.js | 0.0.1         |
+
+QRCode.js ([davidshimjs/qrcodejs](https://github.com/davidshimjs/qrcodejs), MIT License) is the JavaScript library behind the `cWebQrCode` web control, which lets users scan a one-time password (TOTP) secret with their smartphone. It has no dependencies and is included in the library's `AppHtml\QRCode` folder, together with its license. Reference `qrcode/qrcode.min.js` and `Custom/WebQrCode.js` in your web application's `index.html`.
+
+DFSecurity uses QRCode.js, and the QRCode.js sample pages (`index.html` and `index-svg.html`) in that folder use jQuery. jQuery 4.1.0 is included as `jquery.min.js` and is loaded by those pages with Subresource Integrity (SRI). The QRCode.js library itself and the `cWebQrCode` control do not call jQuery.
 
 ## General Information
 
 | Product  | Version           |
 | -------- | ----------------- |
-| DataFlex | 23.0, 24.0, 25.0  |
+| DataFlex | 23.0, 24.0, 25.0, 26.0 |

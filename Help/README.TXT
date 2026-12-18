@@ -1,4 +1,18 @@
 ================================================================================
+Welcome to the DataFlex Security framework 1.4.1 release!
+================================================================================
+
+Release date: 2026, December
+
+Changes:
+* Added support for DataFlex 26.0
+* Updated jQuery to version 4.1.0 (previously 1.8.3) for the QRCode sample pages
+  (index.html and index-svg.html) in the library and demo workspaces
+* The jQuery script tags now use Subresource Integrity (SRI), with an integrity
+  hash and crossorigin="anonymous", as recommended by jQuery
+* The demo workspace's QRCode sample files are now identical to the library's
+
+================================================================================
 Welcome to the DataFlex Security framework 1.4.0 release!
 ================================================================================
 
