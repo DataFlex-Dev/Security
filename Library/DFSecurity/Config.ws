@@ -1,10 +1,12 @@
 [Workspace]
-Home=.
+Home=.\
 AppHTMLPath=AppHtml
 AppSrcPath=AppSrc
-DataPath=
-DDSrcPath=
+DataPath=.
+DDSrcPath=.
 IdeSrcPath=IdeSrc
-ProgramPath=
+ProgramPath=.
 FileList=DummyFilelist.cfg
 Description=Library with API's for encryption, hashing, two-factor authentication.
+BitmapPath=.
+HelpPath=.
